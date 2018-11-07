@@ -1,2 +1,2 @@
 Welcome to the go_project wiki!
-lsvlkvlknsdvlknds SDKNF skldjfnalksjdf klajshdf as
+lsvlkvlknsdvlknds SDKNF skldjfnalksjdf klajshdf as [[Link Text|Home]]
